@@ -1,0 +1,92 @@
+{
+  "item": {
+    "id": "com.wristling.game",
+    "restype": "quick_app",
+    "name": "腕上精灵",
+    "description": "🥚 第一颗蛋等一分钟就会破壳。金木水火土五系随机，猜猜自己会遇见谁。\n🍓 等咖啡的时候，轻晃手腕或点三下果树，摘点浆果留着喂它。\n🌙 晚上再打开，森林已经入夜了。选「睡觉」，就能看它窝进树洞，一呼一吸地打盹。\n\n目前支持小米手环9及以上版本，并且适配了手表尺寸。\n\n未来版本计划，会后续加入\n农场、工坊、战斗等功能，敬请期待！",
+    "preview": [
+      "media/weyes.png",
+      "media/borchard.png",
+      "media/wmap2.png",
+      "media/wcurrent.png",
+      "media/wsoil.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/Gemini_Generated_Image (1).webp",
+    "author": [
+      {
+        "name": "youlinself",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
+    "xmb11": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
+    "xmws4xring": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
+    "xmws3": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
+    "xmws441": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
+    "xmws4": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
+    "xmws541": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
+    "xmws5": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
