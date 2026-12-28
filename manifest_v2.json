@@ -22,11 +22,6 @@
   },
   "links": [],
   "downloads": {
-    "xmb9": {
-      "version": "0.1.1",
-      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
-      "versionCode": 1
-    },
     "xmb10": {
       "version": "0.1.1",
       "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
@@ -52,17 +47,22 @@
       "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
       "versionCode": 1
     },
+    "xmb9": {
+      "version": "0.1.1",
+      "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
+      "versionCode": 1
+    },
     "xmb9p": {
       "version": "0.1.1",
       "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
       "versionCode": 1
     },
-    "xmws4xring": {
+    "xmws3": {
       "version": "0.1.1",
       "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
       "versionCode": 1
     },
-    "xmws3": {
+    "xmws4xring": {
       "version": "0.1.1",
       "file_name": "downloads/com.wristling.game.release.0.1.1.rpk",
       "versionCode": 1
