@@ -6,7 +6,7 @@
 
 原创像素风 · 五行精灵 · 轻量养成 · 秘境探索
 
-[📦 下载 V0.1.1](https://github.com/youlinself/SpriteOnTheWrist-Releases/raw/refs/heads/main/downloads/com.wristling.game.release.0.1.1.rpk) · [💬 问题反馈](https://github.com/youlinself/SpriteOnTheWrist-Releases/issues)
+[📦 下载 V0.1.1](https://github.com/youlinself/SpriteOnTheWrist-Releases/raw/refs/heads/main/downloads/com.youlinself.wristling.release.0.1.1.rpk) · [💬 问题反馈](https://github.com/youlinself/SpriteOnTheWrist-Releases/issues)
 
 <img src="screenshots/band-home.png" alt="小米手环9：多精灵家园" height="350">
 &nbsp;
@@ -72,7 +72,7 @@
 | 圆屏手表 | 圆屏布局适配；具体型号及固件需以实际测试和发布说明为准 |
 
 - 本游戏采用小米 Vela 快应用（RPK）形式，本地单机养成。
-- **当前公开安装包：[V0.1.1 RPK](downloads/com.wristling.game.release.0.1.1.rpk)**（点击后下载或选择 Download raw file）。
+- **当前公开安装包：[V0.1.1 RPK](downloads/com.youlinself.wristling.release.0.1.1.rpk)**（点击后下载或选择 Download raw file）。
 - 首发计划免费，AstroBox 上架状态请以平台实际显示为准，可在资源库搜索「腕上精灵」。
 - 具体发布设备配置详见 [资源清单](manifest_v2.json)，不同设备的实际安装兼容性以测试结果为准。后续版本可关注 [Releases](https://github.com/youlinself/SpriteOnTheWrist-Releases/releases)。
 - 建议更新时保留原应用，避免卸载重装造成存档丢失。
