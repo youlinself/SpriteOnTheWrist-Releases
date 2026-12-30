@@ -6,7 +6,7 @@
 
 原创像素风 · 五行精灵 · 轻量养成 · 秘境探索
 
-[📦 下载 V0.1.1](https://github.com/youlinself/SpriteOnTheWrist-Releases/raw/refs/heads/main/downloads/com.youlinself.wristling.release.0.1.1.rpk) · [💬 问题反馈](https://github.com/youlinself/SpriteOnTheWrist-Releases/issues)
+[📦 下载 V0.1.1](https://github.com/youlinself/SpriteOnTheWrist-Releases/raw/refs/heads/main/downloads/com.youlinself.wristling.release.0.1.1.rpk) · [📖 玩家 Wiki](https://youlinself.github.io/SpriteOnTheWrist-Releases/) · [💬 问题反馈](https://github.com/youlinself/SpriteOnTheWrist-Releases/issues)
 
 <img src="screenshots/band-home.png" alt="小米手环9：多精灵家园" height="350">
 &nbsp;
@@ -15,6 +15,10 @@
 <sub>小米手环 9 / 圆屏手表 · 游戏模拟器运行截图</sub>
 
 </div>
+
+## 📖 官方玩家 Wiki
+
+[打开网页版玩家指南](https://youlinself.github.io/SpriteOnTheWrist-Releases/)（GitHub Pages 启用后可访问）。包含安装指引、成长攻略、五行秘境、V0.1.1 五系完整精灵图鉴及常见问题。网页文件见 [docs/index.html](docs/index.html)。
 
 ## 关于游戏
 
