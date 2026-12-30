@@ -18,7 +18,7 @@
 
 ## 📖 官方玩家 Wiki
 
-[打开网页版玩家指南](https://youlinself.github.io/SpriteOnTheWrist-Releases/)（GitHub Pages 启用后可访问）。包含安装指引、成长攻略、五行秘境、V0.1.1 五系完整精灵图鉴及常见问题。网页文件见 [docs/index.html](docs/index.html)。
+[打开网页版玩家指南](https://youlinself.github.io/SpriteOnTheWrist-Releases/)。包含安装指引、成长攻略、五行秘境、V0.1.1 五系完整精灵图鉴及常见问题。网页文件见 [docs/index.html](docs/index.html)。
 
 ## 关于游戏
 
